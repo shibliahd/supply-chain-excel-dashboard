@@ -1,5 +1,7 @@
 # Supply Chain Excel Dashboard
 
+**📊 [Live interactive dashboard](https://shibliahd.github.io/dashboards/supply/)**: filter the data and hover any chart.
+
 An Excel dashboard for a makeup brand's supply chain. Which suppliers and carriers cause quality problems, where is stock running out, and which shipping mode is cheapest?
 
 **Tool:** Excel only. `SUMIFS`, `AVERAGEIFS`, `COUNTIF`, `INDEX`/`MATCH`, `LARGE`, `IFERROR`, an Excel Table and native charts. Every number on the dashboard is a live formula.
